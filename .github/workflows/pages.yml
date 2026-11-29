@@ -25,6 +25,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
         with:
+          ruby-version: '4.0'  # mesma série do Gemfile.lock
           bundler-cache: true
       - run: bundle exec jekyll build
         env:
