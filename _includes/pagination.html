@@ -1,13 +1,12 @@
 <nav class='pagination'>
   {% if page.previous_page and page.next_page %}
-  <a href='{{ page.previous_page }}/'>&laquo; Previous chapter</a> <a href='{{ page.next_page }}/'>Next
-    chapter &raquo;</a>
+  <a href='{{ site.baseurl }}{{ page.previous_page }}/'>&laquo; Capítulo anterior</a> <a href='{{ site.baseurl }}{{ page.next_page }}/'>Próximo capítulo &raquo;</a>
   {% else %}
   {% if page.previous_page %}
-  <a href='{{ page.previous_page }}/'>&laquo; Previous chapter</a>
+  <a href='{{ site.baseurl }}{{ page.previous_page }}/'>&laquo; Capítulo anterior</a>
   {% else %}
   {% if page.next_page %}
-  <a href='{{ page.next_page }}/'>Next chapter &raquo;</a>
+  <a href='{{ site.baseurl }}{{ page.next_page }}/'>Próximo capítulo &raquo;</a>
   {% endif %}
   {% endif %}
   {% endif %}

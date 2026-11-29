@@ -13,16 +13,16 @@ class TestBook < Minitest::Test
   end
 
   def click_next_link
-    first(:link, "Next").click
+    first(:link, "Próximo").click
   end
 
   def click_previous_link
-    first(:link, "Previous").click
+    first(:link, "anterior").click
   end
 
   def test_home_about_link
     go_home
-    click_link "About Joy of Elixir"
+    click_link "Sobre o livro"
     assert page.has_content?("The book is currently very much a work-in-progress")
   end
 

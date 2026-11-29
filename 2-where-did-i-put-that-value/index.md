@@ -1,0 +1,8 @@
+---
+layout: chapter
+title: Where did I put that value?
+previous_page: /1-appeasing-the-masses
+next_page: /3-lovely-lists
+---
+
+{% include ch/2.md %}

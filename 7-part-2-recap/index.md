@@ -1,0 +1,8 @@
+---
+layout: chapter
+title: Building on the foundations of what was already there, but you didn't see yet
+previous_page: /6-pattern-matching
+next_page: /8-strings-input-and-output
+---
+
+{% include ch/7.md %}

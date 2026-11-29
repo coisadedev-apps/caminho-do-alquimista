@@ -1,0 +1,7 @@
+---
+layout: chapter
+previous_page: /17-mix-dependencies
+title: Automated testing
+---
+
+{% include ch/18.md %}

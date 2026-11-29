@@ -1,4 +1,8 @@
 _site
 .sass-cache
 .jekyll-metadata
-book.pdf
+livro.pdf
+livro.epub
+vendor
+.bundle
+.jekyll-cache

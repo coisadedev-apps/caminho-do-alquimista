@@ -13,20 +13,33 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Joy of Elixir
+title: "Elixir: O Caminho do Alquimista"
+lang: pt-BR
+repo_url: "https://github.com/coisadedev-apps/caminho-do-alquimista"
+# link de compra do PDF/EPUB na Coisa de Dev Academy
+academy_url: "https://coisadedevacademy.com.br/"  # trocar pela página do livro (no molde de /e-books-linux/) quando existir
 
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/caminho-do-alquimista" # GitHub Pages da org; use "" se ganhar domínio próprio
+url: "https://coisadedev-apps.github.io"
 exclude:
   - pdf.rb
-  - book.pdf
+  - livro.pdf
+  - livro.epub
   - spec
   - Rakefile
   - Gemfile
   - Gemfile.lock
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - OUTLINE.md
+  - test
+  - vendor
 
 # Build settings
 markdown: kramdown
+kramdown:
+  parse_block_html: true  # Markdown dentro de <section>, <aside>, <div>
 
 
 elixir_version: v1.10.4
