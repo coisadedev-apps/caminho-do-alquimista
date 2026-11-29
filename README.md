@@ -1,5 +1,7 @@
 # Elixir: O Caminho do Alquimista
 
+> **🇺🇸 Elixir: The Alchemist's Path** is an updated, Brazilian Portuguese adaptation of [Joy of Elixir](https://joyofelixir.com) by Ryan Bigg: a gentle introduction to programming for absolute beginners, using Elixir. The book is written in **Portuguese (pt-BR)** and kept up to date with current Elixir releases. Read it online at [coisadedev-apps.github.io/caminho-do-alquimista](https://coisadedev-apps.github.io/caminho-do-alquimista/). Licensed under [CC BY-SA 4.0](LICENSE), like the original. Not endorsed by Ryan Bigg.
+
 Uma introdução gentil à programação com Elixir, em português, para quem nunca programou.
 
 Leia online de graça em [coisadedev-apps.github.io/caminho-do-alquimista](https://coisadedev-apps.github.io/caminho-do-alquimista/) ou compre o PDF/EPUB na [Coisa de Dev Academy](https://coisadedevacademy.com.br). O conteúdo é o mesmo nos dois.
@@ -51,10 +53,14 @@ Os capítulos 16 a 18 ficaram incompletos no original e ainda não entram no liv
 
 ## Rodando localmente
 
-Requer Ruby (versão em `.tool-versions`).
+Requer Ruby com os headers de desenvolvimento e um compilador C (algumas gems compilam extensões nativas):
+
+- Fedora: `sudo dnf install ruby-devel gcc gcc-c++ make redhat-rpm-config`
+- Debian/Ubuntu: `sudo apt install ruby-dev build-essential`
 
 ```sh
 bundle config set --local path vendor/bundle
+bundle config set --local without test   # pula as gems dos testes de navegador
 bundle install
 bundle exec jekyll serve
 ```
