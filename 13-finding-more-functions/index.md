@@ -1,0 +1,8 @@
+---
+layout: chapter
+previous_page: /12-conditional-code
+next_page: /14-modules-and-structs
+title: Finding more functions
+---
+
+{% include ch/13.md %}

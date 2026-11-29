@@ -1,0 +1,8 @@
+---
+layout: chapter
+previous_page: /7-part-2-recap
+next_page: /9-lists
+title: "Built-in functions: strings, input and output"
+---
+
+{% include ch/8.md %}

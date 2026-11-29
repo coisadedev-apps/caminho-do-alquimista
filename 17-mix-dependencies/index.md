@@ -1,0 +1,8 @@
+---
+layout: chapter
+previous_page: /16-introduction-to-mix
+next_page: /18-automated-testing
+title: Mix dependencies
+---
+
+{% include ch/17.md %}

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
   {% include head.html %}
   <body>
     <div class="wrapper">
 
-      <h1><a href='/toc.html'>Joy of Elixir</a></h1>
+      <h1><a href='{{ site.baseurl }}/toc.html'>{{ site.title }}</a></h1>
 
       {% include pagination.html %}
 
@@ -15,9 +15,10 @@
       {% include pagination.html %}
 
       <footer>
-        <small><a href='/about.html'>About Joy of Elixir</a></small>
+        <small><a href='{{ site.baseurl }}/about.html'>Sobre o livro</a> &middot;
+          Baseado em <a href='https://joyofelixir.com'>Joy of Elixir</a>, de Ryan Bigg &middot;
+          <a href='https://creativecommons.org/licenses/by-sa/4.0/deed.pt_BR'>CC BY-SA 4.0</a></small>
       </footer>
     </div>
-    {% include ga.html %}
   </body>
 </html>

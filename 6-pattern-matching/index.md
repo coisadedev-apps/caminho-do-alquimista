@@ -1,0 +1,8 @@
+---
+layout: chapter
+title: Pattern Matching
+previous_page: /5-funky-functions
+next_page: /7-part-2-recap
+---
+
+{% include ch/6.md %}

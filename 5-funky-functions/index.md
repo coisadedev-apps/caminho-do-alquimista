@@ -1,0 +1,8 @@
+---
+layout: chapter
+title: Funky Functions
+previous_page: /4-marvellous-maps
+next_page: /6-pattern-matching
+---
+
+{% include ch/5.md %}

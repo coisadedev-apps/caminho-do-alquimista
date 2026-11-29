@@ -1,0 +1,8 @@
+---
+layout: chapter
+title: Modules
+previous_page: /13-finding-more-functions
+next_page: /15-part-3-recap
+---
+
+{% include ch/14.md %}

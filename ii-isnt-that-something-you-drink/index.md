@@ -1,0 +1,8 @@
+---
+layout: chapter
+title: Elixir? Isn't that something you drink?
+previous_page: /i-but-who-is-this-book-for-really
+next_page: /1-appeasing-the-masses
+---
+
+{% include ch/ii.md %}

@@ -1,0 +1,8 @@
+---
+layout: chapter
+title: "Part 3: Recap"
+previous_page: /14-modules-and-structs
+next_page: /16-introduction-to-mix
+---
+
+{% include ch/15.md %}

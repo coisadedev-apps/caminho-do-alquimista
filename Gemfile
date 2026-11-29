@@ -19,10 +19,11 @@ gem "jekyll", "~> 4"
 group :jekyll_plugins do
 end
 
-gem 'pry'
-gem 'rake'
-gem 'minitest'
-gem 'capybara'
-gem 'launchy'
-gem 'chromedriver-helper'
-gem 'selenium-webdriver'
+group :test do
+  gem 'pry'
+  gem 'rake'
+  gem 'minitest'
+  gem 'capybara'
+  gem 'launchy'
+  gem 'selenium-webdriver'
+end
