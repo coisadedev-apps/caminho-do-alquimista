@@ -26,7 +26,7 @@ Crédito sugerido para quem reutilizar:
 |---|---|---|---|
 | Sobre | `_includes/ch/about.md` | ⬜ | ⬜ |
 | I. Para quem é este livro? | `_includes/ch/i.md` | ⬜ | ⬜ |
-| II. Elixir? Isso não é de beber? | `_includes/ch/ii.md` | ⬜ | ⬜ |
+| II. Elixir? Um drink, um remédio...? | `_includes/ch/ii.md` | ✅ | ✅ |
 | 1. Agradando a multidão | `_includes/ch/1.md` | ⬜ | ⬜ |
 | 2. Onde foi que eu guardei esse valor? | `_includes/ch/2.md` | ⬜ | ⬜ |
 | 3. Listas | `_includes/ch/3.md` | ⬜ | ⬜ |
