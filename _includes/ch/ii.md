@@ -1,51 +1,51 @@
 <section class='break'>
 
-## II. Elixir? Isn't that something you drink?
+## II. Elixir? Um drink, um remédio...?
 
-Elixir *the programming language* is very different from an elixir which <a href="https://en.wikipedia.org/wiki/Elixir" target="_blank">Wikipedia defines</a> as:
+Elixir, *a linguagem de programação*, é bem diferente de um elixir, que a <a href="https://en.wikipedia.org/wiki/Elixir" target="_blank">Wikipédia (em inglês) define</a> como:
 
-> a clear, sweet-flavored liquid used for medicinal purposes
+> um líquido límpido e adocicado, usado para fins medicinais
 
-And for <a href="https://en.wikipedia.org/wiki/Elixir_(programming%20language)" target="_blank">the programming language variant</a> it says:
+Já sobre <a href="https://pt.wikipedia.org/wiki/Elixir_(linguagem_de_programa%C3%A7%C3%A3o)" target="_blank">a versão linguagem de programação</a>, ela diz:
 
-> Elixir is a functional, concurrent, general-purpose programming language that runs on the Erlang virtual machine (BEAM).
+> Elixir é uma linguagem de programação funcional, concorrente, de propósito geral que executa na máquina virtual Erlang (BEAM).
 
-The first explanation seems like it is written in easy-to-understand perfectly-cromulent English. You read each word and you understand it as much as each other word. The second explanation is a stream of words that your nerdy friend would espouse right after pushing up their glasses and they'd probably prefix the sentence with "Well, actually \[pause for dramatic effect\]".
+A primeira explicação parece escrita num português claro e perfeitamente compreensível. Você lê cada palavra e entende todas elas. A segunda é uma enxurrada de palavras que aquele seu amigo nerd soltaria logo depois de empurrar os óculos para cima do nariz, provavelmente começando com um "Então, tecnicamente... \[pausa dramática\]".
 
-Sure, *some* of the words you'd understand, but the rest is nerdy-gobbledegook.
+Tá, *algumas* dessas palavras você entende, mas o resto é nerdês puro.
 
-What the devil does "functional" even mean? Does it mean that it works? Well I sure would hope it works! Otherwise, what's the point of this book? May as well close it now. There can't be any use of using a programming language that isn't functional!
+O que diabos "funcional" quer dizer? Que funciona? Bom, espero mesmo que funcione! Senão, qual o sentido deste livro? Melhor fechar agora. Não tem por que usar uma linguagem de programação que não funciona!
 
-Concurrent? What? Things happen at the same time? Why is that important?
+Concorrente? Como assim? Concorre com quem? Coisas acontecem ao mesmo tempo? E por que isso importa?
 
-What even is an Erlang? Is that like Klingon?
+E o que diabos é um Erlang? É tipo <a href="https://pt.wikipedia.org/wiki/Klingons" target="_blank">klingon</a>?
 
-Furthermore, what is a *virtual machine* and what makes it different from a regular machine? Does it have anything to do with virtual reality?
+Além disso, o que é uma *máquina virtual* e o que ela tem de diferente de uma máquina normal? Tem a ver com realidade virtual?
 
-What is a BEAM? I've seen the Olympics, is it like the balance beam? Or is it like a light beam? Or does it somehow aid in the architecture of buildings? You'll discover later on what it means, but right now it is not as important as the description makes it seem.
+E o que raios é BEAM? Você vai descobrir mais adiante o que isso significa, mas agora não é tão importante quanto a descrição faz parecer.
 
-It is a sentence very clearly written by one of your nerdy friend's compatriots for all the other nerdy people to understand. They'd all read the sentence and nod sagely and say stuff like "ahhh yes that is correct and succinct and easy to understand". That is because they are nerds and they *live* this stuff. You are new and we should at least make *some* effort not to scare you off with such talk!
+É uma frase claramente escrita por um dos colegas do seu amigo nerd, para todos os outros nerds entenderem. Eles leem a frase, concordam com a cabeça com ar de sabedoria e dizem coisas como "ahhh sim, isso está correto, sucinto e fácil de entender". Isso porque eles são nerds e *vivem* essas coisas. Você está chegando agora, e o mínimo que a gente pode fazer é *algum* esforço para não te assustar com esse tipo de conversa!
 
 </section>
 
 <section class="break">
 
-### A Normal-human-friendly explanation is required
+### Precisamos de uma explicação para humanos
 
-Never mind the nerd-compatible explanations of what Elixir-the-programming-language is. Those are written for the nerds. Let's try this one on for size:
+Esqueça as explicações compatíveis com nerds sobre o que é Elixir-a-linguagem-de-programação. Essas foram escritas para os nerds. Vamos experimentar esta aqui:
 
-> Elixir is a programming language that humans use to ask the computer to perform certain actions.
+> Elixir é uma linguagem de programação que os humanos usam para pedir ao computador que faça certas coisas.
 
-That's a pretty good explanation. I can say that because I am writing the book. I get to write whatever I want: that's how this works. I write, you read.
+Uma explicação muito boa. Posso dizer isso porque sou eu que estou escrevendo o livro. *Agora sou eu, Ryan: você teve a sua chance e fez um bom trabalho* :-) Eu escrevo o que eu quiser: é assim que funciona. Eu escrevo, você lê.
 
-This new explanation uses simple English words to describe what you would use Elixir to do. It doesn't explain its fancy features using words like "functional" and "concurrent", and it *certainly* does not mention anything about BEAMs or machines, virtual or not.
+Essa nova explicação usa palavras simples para descrever para que você usaria Elixir. Ela não explica os recursos sofisticados da linguagem com palavras como "funcional" e "concorrente", e *com certeza* não menciona nada de BEAM nem de máquinas, virtuais ou não.
 
-The explanation is so good that it could be used to explain any programming language in existence. So it is probably *too* generic. It's like the black-and-white labelled food you find on the bottom shelf at the supermarket for a dollar. It does the job, but it doesn't quite sit well in your stomach soon after.
+A explicação é tão boa que serviria para explicar qualquer linguagem de programação que existe. Então ela provavelmente é genérica *demais*. É tipo aquele produto de rótulo genérico, sem marca, que fica na prateleira de baixo do mercado por dois reais. Cumpre o papel, mas não cai muito bem no estômago logo depois.
 
-Ok, so let's re-vamp it! Simple Explanation Of Elixir The Programming Language, Version Two, here we go:
+Ok, então vamos dar uma repaginada! Explicação Simples De Elixir A Linguagem De Programação, Versão Dois, lá vamos nós:
 
-> Elixir is an extremely fun and easy-to-use programming language that humans use to ask the computer to do things. You can write programs that are easy-to-understand for humans and computers alike. *Writing Elixir is a joy*.
+> Elixir é uma linguagem de programação extremamente divertida e fácil de usar, que os humanos usam para pedir ao computador que faça coisas. Você consegue escrever programas fáceis de entender tanto para humanos quanto para computadores. *Escrever Elixir é uma alegria*.
 
-Oh yeah! That's so much better. It gets the people *going*. Speaking of which, a small crowd of a few hundred people has gathered around. "Joy? I like joy!", they shout. Then they say: "We want to see some Elixir code! Enough talk!". Uh oh, the masses are getting rowdy. I better give the people what they want.
+Aí sim! Muito melhor. Isso anima a galera. Por falar nisso, uma pequena multidão de algumas centenas de pessoas se juntou por aqui. "Alegria? Eu gosto de alegria!", gritam. E aí dizem: "Queremos ver código Elixir! Chega de conversa!". Xi, a multidão está ficando agitada. Melhor dar ao povo o que ele quer.
 
 </section>
