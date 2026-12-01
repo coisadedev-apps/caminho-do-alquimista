@@ -25,7 +25,7 @@ Crédito sugerido para quem reutilizar:
 | Capítulo | Arquivo | Tradução | Atualização (Elixir atual) |
 |---|---|---|---|
 | Sobre | `_includes/ch/about.md` | ⬜ | ⬜ |
-| I. Para quem é este livro? | `_includes/ch/i.md` | ⬜ | ⬜ |
+| I. Para quem é este livro, afinal? | `_includes/ch/i.md` | ✅ | ✅ |
 | II. Elixir? Um drink, um remédio...? | `_includes/ch/ii.md` | ✅ | ✅ |
 | 1. Agradando a multidão | `_includes/ch/1.md` | ⬜ | ⬜ |
 | 2. Onde foi que eu guardei esse valor? | `_includes/ch/2.md` | ⬜ | ⬜ |
