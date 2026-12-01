@@ -38,8 +38,8 @@ class TestBook < Minitest::Test
 
   def test_toc_navigation_ii
     go_toc
-    click_link "Elixir? Isn't that something you drink?"
-    assert page.has_content?("II. Elixir? Isn't that something you drink?")
+    click_link "Elixir? Um drink, um remédio...?"
+    assert page.has_content?("II. Elixir? Um drink, um remédio...?")
   end
 
   def test_toc_navigation_1
@@ -141,7 +141,7 @@ class TestBook < Minitest::Test
   def test_walkthrough_forwards
     visit "http://localhost:4000/i-but-who-is-this-book-for-really/"
     click_next_link
-    assert page.has_content?("II. Elixir? Isn't that something you drink?")
+    assert page.has_content?("II. Elixir? Um drink, um remédio...?")
     click_next_link
     assert page.has_content?("1. Appeasing the masses with code")
     click_next_link
@@ -206,7 +206,7 @@ class TestBook < Minitest::Test
     click_previous_link
     assert page.has_content?("1. Appeasing the masses with code")
     click_previous_link
-    assert page.has_content?("II. Elixir? Isn't that something you drink?")
+    assert page.has_content?("II. Elixir? Um drink, um remédio...?")
     click_previous_link
     assert page.has_content?("I. Para quem é este livro, afinal?")
   end
