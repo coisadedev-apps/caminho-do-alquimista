@@ -32,8 +32,8 @@ class TestBook < Minitest::Test
 
   def test_toc_navigation_i
     go_toc
-    click_link "But who is this book for really?"
-    assert page.has_content?("I. But who is this book for, really?")
+    click_link "Para quem é este livro, afinal?"
+    assert page.has_content?("I. Para quem é este livro, afinal?")
   end
 
   def test_toc_navigation_ii
@@ -208,7 +208,7 @@ class TestBook < Minitest::Test
     click_previous_link
     assert page.has_content?("II. Elixir? Isn't that something you drink?")
     click_previous_link
-    assert page.has_content?("I. But who is this book for, really?")
+    assert page.has_content?("I. Para quem é este livro, afinal?")
   end
 
   def teardown

@@ -1,23 +1,23 @@
 <section class='break'>
 
-## I. But who is this book for, really?
+## I. Para quem é este livro, afinal?
 
-On [the opening page](https://joyofelixir.com) you might've seen this:
+Na [página de abertura](https://joyofelixir.com) você deve ter visto isto:
 
-> Joy of Elixir is a gentle introduction to programming, aimed at people who already know some things about computers, but who have little-to-no programming experience. If you think you don't know enough about computers, well you got here already and that's enough!
+> Joy of Elixir é uma introdução gentil à programação, feita para quem já conhece algumas coisas sobre computadores, mas tem pouca ou nenhuma experiência com programação. Se você acha que não sabe o suficiente sobre computadores, olha só: você já chegou até aqui, e isso basta!
 
-Or you might've just gone straight to the "read it online" link and missed that. Anyway, now that I have your attention and you've read that little paragraph you might be thinking: but who is this book for, really? Well, let me lay it out plain and simple like:
+Ou talvez você tenha ido direto no link "leia online" e nem tenha visto isso. De qualquer forma, agora que eu tenho a sua atenção e você leu esse paragrafozinho, deve estar pensando: mas para quem é este livro, afinal? Bom, deixa eu colocar da forma mais clara e simples possível:
 
-This book is for you.
+Este livro é para você.
 
-*This book is for anyone who has ever wanted to learn to program.* You might've attempted it before. You might not have. You might've read some very *dry* books on programming and been turned off programming altogether, but now you're back here. I'm glad you're still with us. Thanks for giving us all another shot.
+*Este livro é para qualquer pessoa que já quis aprender a programar.* Talvez você já tenha tentado antes. Talvez não. Talvez você tenha lido alguns livros de programação bem *secos* e tenha desistido de programação de vez, mas agora está de volta aqui. Fico feliz que você ainda esteja com a gente. Obrigado por dar mais uma chance.
 
-If the extent of your programming experience is using functions like `SUM(A1:A23)` in Microsoft Excel to sum up all the numbers in a few rows, then that's fine. If you have no idea what I'm talking about, then that's fine too.
+Se a sua experiência com programação se resume a usar funções como `SOMA(A1:A23)` no Microsoft Excel para somar todos os números de algumas linhas, tudo bem. Se você não faz ideia do que eu estou falando, tudo bem também.
 
-The extent of your programming knowledge might just be telling the computer to always put a signature at the end of your emails. Something official looking with your name, job title and phone number. There might even be a pithy quote at the end. Yes, even that is programming. You've given the computer an instruction and it's dutifully carrying it out until told otherwise.
+Todo o seu conhecimento de programação talvez se resuma a mandar o computador sempre colocar uma assinatura no final dos seus e-mails. Algo com cara de oficial, com seu nome, seu cargo e seu telefone. Talvez até com uma frase de efeito no final. Sim, até isso é programação. Você deu uma instrução ao computador e ele a cumpre direitinho até que alguém mande o contrário.
 
-You're reading this book on a computer device of some description and that's a perfect start. You probably know what a web browser is. You have some idea that programming lets you boss the computer around and cut down on the repetitiveness of some computer-based tasks. That's brilliant. You'll do well here.
+Você está lendo este livro em algum tipo de dispositivo eletrônico e isso já é um ótimo começo. Provavelmente você sabe o que é um navegador de internet. Tem alguma noção de que programar permite mandar o computador fazer o que você quer e acabar com a repetição de certas tarefas. Isso é ótimo. Você vai se dar bem aqui.
 
-Now with that out of the way, let's look at what this Elixir thing is.
+Agora que já resolvemos isso, vamos ver o que é esse tal de Elixir.
 
 </section>
