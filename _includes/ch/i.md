@@ -2,15 +2,15 @@
 
 ## I. Para quem é este livro, afinal?
 
-Na [página de abertura](https://joyofelixir.com) você deve ter visto isto:
+Na [página de abertura]({{ site.baseurl }}/) você deve ter visto isto:
 
-> Joy of Elixir é uma introdução gentil à programação, feita para quem já conhece algumas coisas sobre computadores, mas tem pouca ou nenhuma experiência com programação. Se você acha que não sabe o suficiente sobre computadores, olha só: você já chegou até aqui, e isso basta!
+> *Elixir: O Caminho do Alquimista* é uma introdução gentil à programação para quem já sabe usar um computador, mas nunca (ou quase nunca) escreveu código. Se você acha que não sabe o suficiente de computador: você chegou até aqui, e isso já basta!
 
 Ou talvez você tenha ido direto no link "leia online" e nem tenha visto isso. De qualquer forma, agora que eu tenho a sua atenção e você leu esse paragrafozinho, deve estar pensando: mas para quem é este livro, afinal? Bom, deixa eu colocar da forma mais clara e simples possível:
 
 Este livro é para você.
 
-*Este livro é para qualquer pessoa que já quis aprender a programar.* Talvez você já tenha tentado antes. Talvez não. Talvez você tenha lido alguns livros de programação bem *secos* e tenha desistido de programação de vez, mas agora está de volta aqui. Fico feliz que você ainda esteja com a gente. Obrigado por dar mais uma chance.
+*Este livro é para qualquer pessoa que já quis aprender a programar.* Talvez você já tenha tentado antes. Talvez não. Talvez você tenha lido alguns livros de programação bem *secos* e tenha desistido de programação de vez, mas agora está de volta aqui. Fico feliz que você ainda esteja com a gente. Obrigado por nos dar mais uma chance.
 
 Se a sua experiência com programação se resume a usar funções como `SOMA(A1:A23)` no Microsoft Excel para somar todos os números de algumas linhas, tudo bem. Se você não faz ideia do que eu estou falando, tudo bem também.
 
