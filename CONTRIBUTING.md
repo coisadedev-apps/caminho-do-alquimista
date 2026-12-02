@@ -20,7 +20,10 @@ Ao enviar um pull request, você concorda que a sua contribuição será publica
 - **Código Elixir não se traduz:** nomes de módulos e funções (`Enum.map`, `String.upcase`), palavras reservadas e mensagens de erro que o Elixir imprime ficam como estão.
 - **Pode traduzir:** nomes de variáveis, strings e comentários dos exemplos, desde que a saída mostrada no `iex` continue batendo com o código.
 - **Termos técnicos:** na primeira vez, termo em português com o original entre parênteses, por exemplo "casamento de padrões (*pattern matching*)". Depois, use o mais comum na comunidade brasileira. Na dúvida, abra uma issue.
+- **Edite o arquivo certo:** o texto de cada capítulo fica em `_includes/ch/<capítulo>.md` (ex.: `_includes/ch/1.md`). A pasta do capítulo (ex.: `1-appeasing-the-masses/index.md`) só inclui esse arquivo: mexa nela apenas para trocar o `title` da página.
 - Não mude a estrutura HTML (`<section>`, `<aside>`, `<pre><code>`, `<span class='console-…'>`); só o texto.
+- Mantenha as variáveis do Jekyll como estão (`{{site.elixir_version}}`, `{{site.erlang_version}}`). Links internos e imagens começam com `{{ site.baseurl }}/` (ex.: `{{ site.baseurl }}/a-setup-and-install`).
+- Dentro dos blocos de código, use aspas retas (`"`), nunca as curvas (`“ ”`) que alguns editores colocam sozinhos.
 
 ## Atualização técnica
 
