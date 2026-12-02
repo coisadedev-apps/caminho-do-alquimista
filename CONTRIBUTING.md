@@ -13,6 +13,37 @@ Ao enviar um pull request, você concorda que a sua contribuição será publica
 3. Rode o site localmente (`bundle exec jekyll serve`, veja o README) e confira que o capítulo renderiza direito.
 4. Atualize a tabela de **Andamento** no README no mesmo PR.
 
+## Primeira vez? Do fork ao pull request
+
+Quem não é membro da organização não pode dar push direto neste repositório: as contribuições chegam por um **fork** (a sua cópia do projeto no GitHub). O fork é feito **uma vez só**.
+
+1. Clique em **Fork** no topo desta página. Isso cria `github.com/<seu-usuario>/caminho-do-alquimista`.
+2. Clone o **seu fork** e aponte o projeto original como `upstream`:
+   ```sh
+   git clone git@github.com:<seu-usuario>/caminho-do-alquimista.git
+   cd caminho-do-alquimista
+   git remote add upstream https://github.com/coisadedev-apps/caminho-do-alquimista.git
+   ```
+3. Crie uma branch para o capítulo, traduza, faça commit e dê push **no seu fork**:
+   ```sh
+   git switch -c traducao-cap-3
+   # ... edite _includes/ch/3.md ...
+   git add -A
+   git commit -m "Traduz o capítulo 3: Listas"
+   git push -u origin traducao-cap-3
+   ```
+4. O GitHub mostra um botão **Compare & pull request**. Abra o PR para a `main` do projeto, com `Closes #<número da issue>` na descrição.
+5. **Pediram ajustes na revisão?** Edite, faça commit e `git push` na mesma branch. O PR atualiza sozinho: não precisa abrir outro nem refazer o fork.
+6. **Antes de começar o próximo capítulo**, traga as novidades do projeto:
+   ```sh
+   git switch main
+   git pull upstream main
+   git push origin main
+   git switch -c traducao-cap-4
+   ```
+
+Deixe marcada a opção **Allow edits by maintainers** ao abrir o PR: assim a gente consegue fazer pequenos ajustes direto na sua branch, se você quiser.
+
 ## Tradução
 
 - **Português do Brasil, tom de conversa.** O original é leve e bem-humorado; mantenha isso. Adapte piadas e referências que não funcionam em português em vez de traduzir ao pé da letra.
