@@ -1,6 +1,6 @@
 ---
 layout: chapter
-title: Appeasing the masses
+title: Agradando o público com código
 previous_page: /ii-isnt-that-something-you-drink
 next_page: /2-where-did-i-put-that-value
 ---
