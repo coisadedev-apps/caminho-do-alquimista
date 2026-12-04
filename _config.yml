@@ -42,6 +42,6 @@ kramdown:
   parse_block_html: true  # Markdown dentro de <section>, <aside>, <div>
 
 
-elixir_version: v1.10.4
-erlang_version: "Erlang/OTP 23 [erts-11.1.1] [source] [64-bit] [smp:16:16] [ds:16:16:10] [async-threads:1] [hipe] [dtrace]"
-erlang_version_truncated: "Erlang/OTP 23 [erts-11.1.1] [source] ..."
+elixir_version: "1.20.5"
+erlang_version: "Erlang/OTP 27 [erts-15.2.7.14] [source] [64-bit] [smp:12:12] [ds:12:12:10] [async-threads:1] [jit:ns]"
+erlang_version_truncated: "Erlang/OTP 27 [erts-15.2.7.14] [source] ..."
