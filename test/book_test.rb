@@ -44,8 +44,8 @@ class TestBook < Minitest::Test
 
   def test_toc_navigation_1
     go_toc
-    click_link "Appeasing the masses with code"
-    assert page.has_content?("1. Appeasing the masses with code")
+    click_link "Agradando o público com código"
+    assert page.has_content?("1. Agradando o público com código")
   end
 
   def test_toc_navigation_2
@@ -143,7 +143,7 @@ class TestBook < Minitest::Test
     click_next_link
     assert page.has_content?("II. Elixir? Um drink, um remédio...?")
     click_next_link
-    assert page.has_content?("1. Appeasing the masses with code")
+    assert page.has_content?("1. Agradando o público com código")
     click_next_link
     assert page.has_content?("2. Now, where did I put that value?")
     click_next_link
@@ -204,7 +204,7 @@ class TestBook < Minitest::Test
     click_previous_link
     assert page.has_content?("2. Now, where did I put that value?")
     click_previous_link
-    assert page.has_content?("1. Appeasing the masses with code")
+    assert page.has_content?("1. Agradando o público com código")
     click_previous_link
     assert page.has_content?("II. Elixir? Um drink, um remédio...?")
     click_previous_link
