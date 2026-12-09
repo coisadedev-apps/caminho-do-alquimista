@@ -1,6 +1,6 @@
 <section class='break'>
 
-## Sobre o "Joy of Elixir"
+## Sobre o *Caminho do Alquimista*
 
 <aside>
 
@@ -17,33 +17,19 @@ Moleza!
 
 </aside>
 
-O Joy of Elixir nasceu porque eu percebi que quase não existia material para quem está começando do zero aprender Elixir. Tem o excelente [guia de introdução no site oficial do Elixir](https://hexdocs.pm/elixir/introduction.html) e o livro [Programming Elixir](https://pragprog.com/titles/elixir16/programming-elixir-1-6/), mas eles parecem feitos mais para programadores experientes. Eles ensinam Elixir partindo do princípio de que você já sabe bastante coisa sobre linguagens de programação. São ótimos livros, mas só são ótimos para quem *já programa*.
+O *Caminho do Alquimista* nasceu de uma necessidade antiga da comunidade Elixir: material bom em português, principalmente para quem está começando. Como o Ryan Bigg bem lembrou no original, tem o excelente [guia de introdução no site oficial do Elixir](https://hexdocs.pm/elixir/introduction.html) e o livro [Programming Elixir](https://pragprog.com/titles/elixir16/programming-elixir-1-6/), mas eles parecem feitos mais para programadores experientes. Eles ensinam Elixir partindo do princípio de que você já sabe bastante coisa sobre linguagens de programação. São ótimos livros, mas só são ótimos para quem *já programa*.
 
 Tem também o maravilhoso [Elixir School](https://elixirschool.com/), que funciona muito bem como guia de referência dos recursos do Elixir, mas quem está começando precisa mesmo é de uma introdução mais gentil.
 
-**O Joy of Elixir não parte do princípio de que você sabe *nada* de programação enquanto te ensina a sua primeira linguagem: Elixir.**
+**Aqui você não precisa saber nada de programação: este livro te ensina a programar do zero, e a sua primeira linguagem vai ser o Elixir.**
 
-Parecia existir um vazio enorme, uma *caverna escura e vazia*, onde deveria haver algo como o excelente [Learn to Program, do Chris Pine](https://pine.fm/LearnToProgram/). Aquele livro é sobre outra linguagem de programação, chamada [Ruby](https://www.ruby-lang.org/pt/), e me parecia que precisava existir um equivalente para Elixir.
+A parte mais difícil já foi feita pelo Ryan, que se inspirou no excelente [Learn to Program, do Chris Pine](https://pine.fm/LearnToProgram/) (um livro para iniciantes em [Ruby](https://www.ruby-lang.org/pt/)) para escrever o [Joy of Elixir](https://joyofelixir.com). Agora o nosso trabalho é reviver o que ele fez e trazer para a nossa língua.
 
-Tem gente que nunca programou *querendo* aprender Elixir (porque quem já aprendeu contou como a linguagem é legal!), mas o apoio para essas pessoas ainda não chegou lá. Então este livro é uma tentativa de preencher esse vazio. No fundo, é uma resposta à pergunta: *"Será que <u>ninguém</u> vai pensar nos iniciantes?"*. Pois é, alguém *está* pensando nos iniciantes.
+Tem muita gente que nunca programou *querendo* aprender Elixir (porque quem já aprendeu contou como a linguagem é legal!), mas, em português, o apoio para essas pessoas ainda não chegou lá. Este livro é uma tentativa de preencher esse vazio. No fundo, é uma resposta à pergunta: *"Será que <u>ninguém</u> vai pensar nos iniciantes?"*. Pois é, alguém *está* pensando nos iniciantes.
 
-Quero que o Joy of Elixir seja a referência para ensinar pessoas (sim, isso inclui você!) a programar *pela primeira vez* usando Elixir. Quero que você sinta a *alegria* que o Elixir (e a programação em geral) pode trazer. Quero que você sinta que tem poder sobre a máquina por causa do conhecimento que está neste livro.
+Queremos que o *Caminho do Alquimista* seja a referência para ensinar pessoas (sim, isso inclui você!) a programar *pela primeira vez* usando Elixir. Queremos que você sinta a *alegria* que o Elixir (e a programação em geral) pode trazer, e que sinta que tem poder sobre a máquina por causa do conhecimento que está neste livro.
 
-***Quero que você se sinta capaz, como uma das pessoas que podem programar os computadores do futuro. Quero que você sinta que pode se tornar programador. Isso não é coisa para "poucos escolhidos". Você também é capaz de aprender.***
-
-</section>
-
-<section>
-
-## Quem fez isto?
-
-A primeira coisa do Joy of Elixir que você provavelmente viu foi o logo. Nada mais justo do que ele ser citado primeiro, já que foi a primeira coisa. O logo foi criado por [Brandon Weaver](https://github.com/baweaver). Valeu, Brandon!
-
-O projeto Joy of Elixir foi criado por [Ryan Bigg](https://ryanbigg.com/) (esse sou eu). Eu adoro ensinar programação e queria escrever algo para ensinar quem nunca programou. Elixir é uma ótima primeira linguagem, porque é simples de aprender, principalmente se você tiver um bom livro mostrando o caminho!
-
-A ideia do livro surgiu enquanto eu trabalhava na [Culture Amp](https://www.cultureamp.com). Eu era mentor de uma desenvolvedora júnior, a Ramya Ravindranath, que queria aprender Elixir mas achou o Programming Elixir um pouco difícil de acompanhar. Mais ou menos na mesma época, um dos meus cunhados, o Dean Lynch, quis aprender a programar, e eu achei que ele deveria aprender Elixir... até perceber que não existia um livro amigável para iniciantes como ele!
-
-Então, na verdade, este livro foi escrito para pessoas como a Ramya e o Dean. Penso muito nos dois enquanto escrevo.
+***Queremos que você se sinta capaz, como uma das pessoas que podem programar os computadores do futuro. Que sinta que pode se tornar programador. Isso não é coisa para "poucos escolhidos". Você também é capaz de aprender.***
 
 </section>
 
