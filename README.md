@@ -24,7 +24,7 @@ Crédito sugerido para quem reutilizar:
 
 | Capítulo | Arquivo | Tradução | Atualização (Elixir atual) |
 |---|---|---|---|
-| Sobre | `_includes/ch/about.md` | ⬜ | ⬜ |
+| Sobre | `_includes/ch/about.md` | ✅ | ✅ |
 | I. Para quem é este livro, afinal? | `_includes/ch/i.md` | ✅ | ✅ |
 | II. Elixir? Um drink, um remédio...? | `_includes/ch/ii.md` | ✅ | ✅ |
 | 1. Agradando o público com código | `_includes/ch/1.md` | ✅ | ⬜ |
